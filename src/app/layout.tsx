@@ -21,7 +21,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://bara-portfolio.pages.dev"),
+  metadataBase: new URL("https://bara-c53.pages.dev"),
   title: "Nur Toha Mubarak (Bara) — AI Builder · Vibe Coder",
   description:
     "Vibe coder dari Poco F4 — bikin bot, agent, image, video, musik & web pakai AI co-pilot. Modal gratisan, ship yang nyata. HSE Fire Watcher × AI eksperimen, Indonesia.",
@@ -47,17 +47,26 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "id_ID",
-    url: "https://bara-portfolio.pages.dev",
+    url: "https://bara-c53.pages.dev",
     title: "Nur Toha Mubarak (Bara) — AI Builder · Vibe Coder",
     description:
       "Vibe coder dari Poco F4 — bikin bot, agent, image, video, musik & web pakai AI co-pilot. Modal gratisan, ship yang nyata.",
     siteName: "Bara · Portfolio",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 627,
+        alt: "Nur Toha Mubarak (Bara) — AI Builder · Vibe Coder",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Nur Toha Mubarak (Bara) — AI Builder · Vibe Coder",
     description:
       "Vibe coder dari Poco F4 — bot, agent, image, video, musik & web. Modal gratisan, ship yang nyata.",
+    images: ["/og-image.png"],
   },
   robots: { index: true, follow: true },
 };
