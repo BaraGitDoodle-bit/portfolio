@@ -4,13 +4,13 @@ export const profile = {
   title: "AI Builder · Vibe Coder",
   tagline: "Eksperimen AI dari Poco F4 — modal gratisan, ship yang nyata.",
   blurb:
-    "Gw bukan engineer dan bukan ahli — cuma orang yang suka AI dan rajin eksperimen. Bot, agent, image, video, musik, web — semua gw rakit dari HP pakai AI co-pilot. Sambil kerja sebagai HSE Fire Watcher, gw shipping pelan-pelan biar makin solid.",
+    "Gw bukan engineer dan bukan ahli — cuma orang yang suka AI dan rajin eksperimen. Bot, agent, image, video, musik, web — semua gw rakit dari HP pakai AI co-pilot. Sekarang gw fokus jadi AI Operator: bangun dan jalanin sistem agent yang kerja sendiri.",
   location: "Jakarta Utara · Bekasi · Indonesia",
   available: true,
   pronouns: "He/Him",
   email: "tohamubarak110@gmail.com",
   socials: {
-    linkedin: "https://www.linkedin.com/in/nur-toha-mubarak",
+    linkedin: "https://www.linkedin.com/in/nur-toha-mubarak-b8329a280",
     instagram: "https://www.instagram.com/al_baraaa02",
     tiktok: "https://www.tiktok.com/@baradoodle",
     threads: "https://www.threads.com/@al_baraaa02",
@@ -68,25 +68,25 @@ export const services = [
 
 export const experience = [
   {
-    role: "HSE Fire Watcher",
-    company: "PT Bina Karya Prima",
-    via: "Penempatan via PT Bina Cipta Abadi",
-    location: "Kota Bekasi, Jawa Barat",
-    period: "Jan 2024 – sekarang",
-    duration: "2 thn 5 bln",
+    role: "Independent AI Operator",
+    company: "Independent",
+    via: undefined, // Experience.tsx reads e.via; field must exist for type-check (renders nothing when falsy)
+    location: "Jakarta Utara, Indonesia · Remote",
+    period: "Nov 2025 – sekarang",
+    duration: "1 thn 1 bln",
     bullets: [
-      "Monitoring high-risk activities di lapangan, fokus hot work (welding/cutting) dengan compliance ke Safe Work Permit.",
-      "Hazard identification proaktif sebelum incident, zero-accident record di area supervisi.",
-      "Skill APAR + initial emergency procedures, adapt cepat ke regulasi K3 / OHS.",
-      "Bikin tools AI internal buat speed-up form HSE, JSA, dan dokumentasi audit.",
+      "Bangun dan jalanin sistem multi-agent harian: agent workflow, MCP tool-calling, RAG, prompt engineering + evaluasi.",
+      "Learning platform (CPNS prep) — React + TypeScript + Vite, bank 150 soal, exam engine, spaced repetition, deploy di Cloudflare Pages. Demo on request.",
+      "Autonomous content pipeline — multi-agent: scripting, voiceover, motion graphics (Remotion), compliance check, distribusi terjadwal ke Meta, dengan human-in-the-loop approval gate. Jalan tiap hari.",
     ],
     skills: [
-      "EHS",
-      "Fire Safety",
-      "Hot Work Permit",
-      "Hazard ID",
-      "Emergency Response",
-      "K3",
+      "AI Agent Orchestration",
+      "Python",
+      "React + TypeScript",
+      "MCP + Tool Calling",
+      "Prompt Engineering",
+      "Linux/VPS",
+      "Docker",
     ],
   },
 ];
@@ -152,6 +152,50 @@ export const skills = {
 
 export const projects = [
   {
+    title: "SaudaDesk",
+    role: "Solo Build · Hackathon",
+    year: "2026",
+    blurb:
+      "Agentic WhatsApp order desk buat distributor India (Infer-a-Thon Track 1): intake teks, voice note, foto chit tulisan tangan, dan PDF PO dalam Hinglish + Marathi → order terstruktur, fuzzy-match katalog, cek stok & kredit, balasan dalam bahasa pembeli, guard cek tiap pesan sebelum terkirim. Demo 5/5 kasus cocok, 19/19 unit test, Apache 2.0. Data sintetis; verifikasi SIE live masih pending.",
+    stack: ["Python", "Superlinked SIE", "GLiNER", "Qwen3", "Apache 2.0"],
+    link: "https://github.com/BaraGitDoodle-bit/saudaDesk",
+    tag: "AI Agent",
+    accent: "amber",
+  },
+  {
+    title: "InboxTriage",
+    role: "Solo Build · Automation Demo",
+    year: "2026",
+    blurb:
+      "Triase inbox otomatis: klasifikasi Lead/Billing/Support/Spam/Newsletter, set prioritas, draft balasan yang aman — urusan uang tidak pernah di-draft otomatis, selalu eskalasi ke manusia. 8 email sintetis, 6/6 test lolos. Dijual sebagai jasa setup triase inbox buat bisnis kecil.",
+    stack: ["Python", "Stdlib only", "JSON"],
+    link: "https://github.com/BaraGitDoodle-bit/portfolio/tree/main/demos/inboxtriage",
+    tag: "Automation",
+    accent: "info",
+  },
+  {
+    title: "FollowUpFlow",
+    role: "Solo Build · Automation Demo",
+    year: "2026",
+    blurb:
+      "Penjadwal follow-up prospek: aturan stage (baru 1 hari, quoted 3 hari, negosiasi 2 hari, stop setelah 14 hari tanpa balasan), draft pesan cuma buat prospek yang jatuh tempo — tidak ada pesan yang terkirim otomatis. 8 prospek sintetis, 5 jatuh tempo, pipeline Rp6.150.000, 5/5 test lolos.",
+    stack: ["Python", "Stdlib only", "CSV"],
+    link: "https://github.com/BaraGitDoodle-bit/portfolio/tree/main/demos/followupflow",
+    tag: "Automation",
+    accent: "success",
+  },
+  {
+    title: "SpendLens",
+    role: "Solo Build · Automation Demo",
+    year: "2026",
+    blurb:
+      "Analisis CSV pengeluaran buat toko kecil: kategorisasi keyword, total per kategori, flag duplikat, baris yang tidak dikenali dilaporkan — tidak ditebak. 14 baris sintetis, total Rp953.000, 5/5 test lolos.",
+    stack: ["Python", "Stdlib only", "CSV"],
+    link: "https://github.com/BaraGitDoodle-bit/portfolio/tree/main/demos/spendlens",
+    tag: "Automation",
+    accent: "amber",
+  },
+  {
     title: "Doodle Jakarta",
     role: "Founder · Content Brand",
     year: "2026",
@@ -199,7 +243,7 @@ export const projects = [
     role: "Solo Build · Internal",
     year: "2025",
     blurb:
-      "AI tool internal buat generate Job Safety Analysis (JSA) tailored ke hazard PT Bina Karya Prima. Dipakai gw sendiri buat speed-up dokumentasi audit HSE. Output PDF field-ready.",
+      "AI tool internal buat generate Job Safety Analysis (JSA) yang tailored ke hazard lapangan. Dipakai gw sendiri buat speed-up dokumentasi audit HSE. Output PDF field-ready.",
     stack: ["Python", "LLM", "PDF Export"],
     tag: "HSE × AI",
     accent: "amber",
@@ -227,7 +271,7 @@ export const projects = [
 ];
 
 export const stats = [
-  { value: "7+", label: "Project shipped" },
+  { value: "11", label: "Project shipped" },
   { value: "3+", label: "AI agent stack" },
   { value: "0", label: "Modal API berbayar" },
   { value: "100%", label: "Built from HP" },

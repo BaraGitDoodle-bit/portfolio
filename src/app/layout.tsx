@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://bara-c53.pages.dev"),
   title: "Nur Toha Mubarak (Bara) — AI Builder · Vibe Coder",
   description:
-    "Vibe coder dari Poco F4 — bikin bot, agent, image, video, musik & web pakai AI co-pilot. Modal gratisan, ship yang nyata. HSE Fire Watcher × AI eksperimen, Indonesia.",
+    "Vibe coder dari Poco F4 — bikin bot, agent, image, video, musik & web pakai AI co-pilot. Modal gratisan, ship yang nyata. AI Operator × AI eksperimen, Indonesia.",
   keywords: [
     "AI Builder Indonesia",
     "Vibe Coder",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     "Doodle Jakarta",
     "Jakarta",
     "Bekasi",
-    "HSE Fire Watcher",
+    "AI Operator",
   ],
   authors: [{ name: "Nur Toha Mubarak (Bara)" }],
   creator: "Nur Toha Mubarak",

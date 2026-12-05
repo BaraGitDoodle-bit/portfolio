@@ -1,0 +1,72 @@
+{
+  "row_count": 14,
+  "total_idr": 953000,
+  "by_category": {
+    "Utilities": {
+      "total_idr": 502000,
+      "count": 3
+    },
+    "Subscriptions": {
+      "total_idr": 135000,
+      "count": 1
+    },
+    "Shopping & Supplies": {
+      "total_idr": 101000,
+      "count": 2
+    },
+    "Transport": {
+      "total_idr": 90000,
+      "count": 4
+    },
+    "Food & Drink": {
+      "total_idr": 75000,
+      "count": 3
+    },
+    "Uncategorized": {
+      "total_idr": 50000,
+      "count": 1
+    }
+  },
+  "top_expenses": [
+    {
+      "date": "2026-11-14",
+      "description": "Internet IndiHome",
+      "amount_idr": 350000
+    },
+    {
+      "date": "2026-11-08",
+      "description": "Langganan domain .id",
+      "amount_idr": 135000
+    },
+    {
+      "date": "2026-11-11",
+      "description": "Listrik token PLN",
+      "amount_idr": 100000
+    },
+    {
+      "date": "2026-11-07",
+      "description": "Shopee - kabel USB-C",
+      "amount_idr": 89000
+    },
+    {
+      "date": "2026-11-04",
+      "description": "Pulsa Telkomsel 50rb",
+      "amount_idr": 52000
+    }
+  ],
+  "duplicates": [
+    {
+      "date": "2026-11-03",
+      "description": "grabbike ke kantor",
+      "amount_idr": 15000,
+      "occurrences": 2
+    }
+  ],
+  "uncategorized": [
+    {
+      "date": "2026-11-13",
+      "description": "Donasi masjid",
+      "amount_idr": "50000"
+    }
+  ]
+}

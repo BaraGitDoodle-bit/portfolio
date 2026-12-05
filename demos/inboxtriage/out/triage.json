@@ -1,0 +1,104 @@
+{
+  "total": 8,
+  "by_category": {
+    "Billing": 1,
+    "Lead": 2,
+    "Newsletter": 1,
+    "Other": 1,
+    "Spam": 1,
+    "Support": 2
+  },
+  "high_priority": 3,
+  "needs_human": 1,
+  "drafts_written": 4,
+  "items": [
+    {
+      "id": "E01",
+      "from": "rina@example.test",
+      "name": "Rina",
+      "subject": "Mau order 50 pcs kaos",
+      "category": "Lead",
+      "priority": "High",
+      "needs_human": false,
+      "draft": "Halo Rina, terima kasih sudah menghubungi kami. Untuk mau order 50 pcs kaos, kami bantu cek dulu ya — boleh info jumlah dan alamat kirimnya? [DRAFT — needs human approval before sending]",
+      "note": ""
+    },
+    {
+      "id": "E02",
+      "from": "budi@example.test",
+      "name": "Budi",
+      "subject": "Minta price list grosir",
+      "category": "Lead",
+      "priority": "High",
+      "needs_human": false,
+      "draft": "Halo Budi, terima kasih sudah menghubungi kami. Untuk minta price list grosir, kami bantu cek dulu ya — boleh info jumlah dan alamat kirimnya? [DRAFT — needs human approval before sending]",
+      "note": ""
+    },
+    {
+      "id": "E03",
+      "from": "dewi@example.test",
+      "name": "Dewi",
+      "subject": "Minta refund, barang rusak",
+      "category": "Billing",
+      "priority": "High",
+      "needs_human": true,
+      "draft": null,
+      "note": "ESCALATE — money matter, a human must reply."
+    },
+    {
+      "id": "E04",
+      "from": "agus@example.test",
+      "name": "Agus",
+      "subject": "Cara reset password akun",
+      "category": "Support",
+      "priority": "Medium",
+      "needs_human": false,
+      "draft": "Halo Agus, terima kasih laporannya. Untuk cara reset password akun, coba langkah ini dulu: tutup lalu buka lagi aplikasinya, lalu coba sekali lagi. Kalau masih bermasalah, kami teruskan ke tim teknis. [DRAFT — needs human approval before sending]",
+      "note": ""
+    },
+    {
+      "id": "E05",
+      "from": "undian@example.test",
+      "name": "Pemenang",
+      "subject": "SELAMAT Anda menang undian Rp10.000.000",
+      "category": "Spam",
+      "priority": "Low",
+      "needs_human": false,
+      "draft": null,
+      "note": "Ignore — do not reply, do not click links."
+    },
+    {
+      "id": "E06",
+      "from": "toko@example.test",
+      "name": "Toko Maju",
+      "subject": "Promo akhir tahun 50%",
+      "category": "Newsletter",
+      "priority": "Low",
+      "needs_human": false,
+      "draft": null,
+      "note": "Archive — no reply needed."
+    },
+    {
+      "id": "E07",
+      "from": "sari@example.test",
+      "name": "Sari",
+      "subject": "Aplikasi error saat checkout",
+      "category": "Support",
+      "priority": "Medium",
+      "needs_human": false,
+      "draft": "Halo Sari, terima kasih laporannya. Untuk aplikasi error saat checkout, coba langkah ini dulu: tutup lalu buka lagi aplikasinya, lalu coba sekali lagi. Kalau masih bermasalah, kami teruskan ke tim teknis. [DRAFT — needs human approval before sending]",
+      "note": ""
+    },
+    {
+      "id": "E08",
+      "from": "joko@example.test",
+      "name": "Joko",
+      "subject": "Terima kasih atas pelayanannya",
+      "category": "Other",
+      "priority": "Low",
+      "needs_human": false,
+      "draft": null,
+      "note": "No draft — low priority, review when free."
+    }
+  ]
+}

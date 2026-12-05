@@ -23,7 +23,7 @@ const HIGHLIGHTS = [
   {
     icon: ShieldCheck,
     title: "Lapangan + digital",
-    body: "Siang gw HSE Fire Watcher di area high-risk industry, malem gw shipping AI tools dari kost. Two timeline yang biasanya kepisah, di gw kebetulan satu — kasih gw konteks kerjaan industri Indonesia yang real.",
+    body: "Siang gw kerja full-time di luar tech, malem gw shipping AI tools dari kost. Two timeline yang biasanya kepisah, di gw kebetulan satu — kasih gw konteks kerjaan industri Indonesia yang real.",
   },
 ];
 
